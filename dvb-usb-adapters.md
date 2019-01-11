@@ -56,7 +56,7 @@ opkg install enigma2-plugin-drivers-dvb-usb-dtt200u
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-dvbsky-classic
 ```
-#dw2102
+# dw2102
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-dw2102
@@ -96,12 +96,12 @@ opkg install enigma2-plugin-drivers-dvb-usb-rtl2832
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-siano
 ```
-#tbs
+# tbs
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-tbs
 ```
-#tbs5520
+# tbs5520
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-tbs5520
