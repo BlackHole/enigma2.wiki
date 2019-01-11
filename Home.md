@@ -9,5 +9,5 @@ opkg install enigma2-plugin-drivers-dvb-usb-af9035
 * sky digital pen (green led)
 ```shell
 opkg update
-enigma2-plugin-drivers-dvb-usb-as102
+opkg install enigma2-plugin-drivers-dvb-usb-as102
 ```
