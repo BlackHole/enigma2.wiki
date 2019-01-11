@@ -5,20 +5,110 @@
 [Sky digital key (led blue) - af9035](#af9035)  
 [Sky digital key (led green) - as102](#as102)  
 
+# geniatech-t230
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-ct2-dvb-usb-geniatech-t230
+```
+# pctv292e
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-ct2-dvb-usb-pctv292e
+```
+# t330
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-ct2-dvb-usb-t330
+```
 # af9015
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-af9015
 ```
-
 # af9035
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-af9035
 ```
-
 # as102
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-as102
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-dib0700
+opkg install enigma2-plugin-drivers-dvb-usb-as102
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-dtt200u
+opkg install enigma2-plugin-drivers-dvb-usb-as102
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-dvbsky-classic
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-dw2102
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-em28xx
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-it913x
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-mn8847x
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-opticombo
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-pctv452e
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-rtl2832
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-siano
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-tbs
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-tbs5520
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-dvb-usb-turbo
+```
+
+```shell
+opkg update
+opkg install enigma2-plugin-drivers-s2-dvb-usb-s960
 ```
