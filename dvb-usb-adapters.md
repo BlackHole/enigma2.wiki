@@ -40,32 +40,32 @@ opkg install enigma2-plugin-drivers-dvb-usb-af9035
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-as102
 ```
-
+# dib0700
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-dib0700
 ```
-
+#dtt200u
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-dtt200u
 ```
-
+#dvbsky-classic
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-dvbsky-classic
 ```
-
+#dw2102
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-dw2102
 ```
-
+#em28xx
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-em28xx
 ```
-
+#it913x
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-it913x
