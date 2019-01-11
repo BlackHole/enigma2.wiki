@@ -2,6 +2,9 @@ Welcome to the openbh enigma2 wiki!
 
 ### DVB-USB ADAPTER
 
+[sky digital key (led blue)](#af9035)
+[sky digital key (led green)](#as102)
+
 # af9035
 ```shell
 opkg update
@@ -14,9 +17,6 @@ opkg install enigma2-plugin-drivers-dvb-usb-as102
 ```
 
 
-[Link-name1](#af9035)
-
-[Link-name2](#as102)
 
 * sky digital pen (blue led)
 ```shell
