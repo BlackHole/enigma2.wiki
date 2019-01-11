@@ -2,8 +2,8 @@ Welcome to the openbh enigma2 wiki!
 
 ### DVB-USB ADAPTER
 
-[sky digital key (led blue)](#af9035)
-[sky digital key (led green)](#as102)
+ [sky digital key (led blue)](#af9035)
+ [sky digital key (led green)](#as102)
 
 # af9035
 ```shell
