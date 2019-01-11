@@ -1,5 +1,10 @@
 ### DVB-USB ADAPTERS
 
+openbh doesn't come with pre-installed driver for dvb-usb tuner.
+Here is a list of known-to-work device with the onboard chipset and the correct plugin you could install by telnet/ssh into the box or by software mangement.
+If you have enough spare flash and you have a not-listed device, feel free to install all the plugin.
+Sometime these driver supports multiple device or you device could be a clone of another one.
+
 [Avermedia A850 - af9015](#af9015)  
 [Avermedia A867 - af9035](#af9035)  
 [Sky digital key (led blue) - af9035](#af9035)  
@@ -39,13 +44,11 @@ opkg install enigma2-plugin-drivers-dvb-usb-as102
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-dib0700
-opkg install enigma2-plugin-drivers-dvb-usb-as102
 ```
 
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-dtt200u
-opkg install enigma2-plugin-drivers-dvb-usb-as102
 ```
 
 ```shell
