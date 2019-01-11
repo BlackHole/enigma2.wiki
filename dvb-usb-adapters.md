@@ -7,7 +7,7 @@ Sometime these driver supports multiple device or you device could be a clone of
 
 [Avermedia A850 - af9015](#af9015)  
 [Avermedia A867 - af9035](#af9035)  
-[Hauppauge WinTV-MiniStick - siano](#siano)
+[Hauppauge WinTV-MiniStick - siano](#siano)  
 [Sky digital key (led blue) - af9035](#af9035)  
 [Sky digital key (led green) - as102](#as102)  
 [VU+ USB TUNER Turbo - turbo](#turbo)  
