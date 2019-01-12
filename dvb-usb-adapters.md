@@ -14,24 +14,23 @@ Legend
 |    S   | scan          |
 |    *   | scan+video    |
 
-| Tuner Device | driver| duo | solo | uno | ultimo | zero | solo2 | duo2 | solose | solo4k | uno4k | ultimo4k | zero4k | uno4kse | duo4k |
-|--------------|-------|-----|------|-----|--------|------|-------|------|--------|--------|-------|----------|--------|---------|-----|
-|[Avermedia A850](#af9015)|af9015|||||||||||||S|S|
-|[Avermedia A867](#af9035)|af9035|
-|[Hauppauge WinTV-MiniStick](#siano)|siano|||||||||||||S|S|
-|[Hauppauge WinTV-Nova-T](#dib0700)|dib0700|  
-|[Hauppauge WinTV-Nova-TD](#dib0700)|dib0700|||||||||||||S|S|
-|[Sky digital key (led blue)](#af9035)|af9035|||||||||||||S|S|  
-|[Sky digital key (led green)](#as102)|as102|||||||||||||S|S|
-|[VU+ USB TUNER Turbo](#turbo)|turbo|*|*|*|*|*|*|*|*|*|*|*|*|*|*|
-|[EVOLVEO XtraTV](#af9035)|af9035|-|-|-|-|-|-|-|-|-|-|-||||
-|[Hama Hybrid DVB-T](#dib0700)|dib0700|-|-|-|-|-|-|-|-|-|-|-||||  
-|[Hauppauge WinTV-soloHD](#em28xx)|em28xx|-|-|-|-|-|-|-|-|-|-|-||||
-|[Mygica/Geniatech S2870](#dib0700)|dib0700|-|-|-|-|-|-|-|-|-|-|-||||
-|[Terratec H7 Revision 4](#dvbsky-classic)|dvbsky-classic|-|-|-|-|-|-|-|-|-|-|-||||
-|[TerraTec T1](#af9035)|af9035|-|-|-|-|-|-|-|-|-|-|-||||
-|[Xbox One Digital TV](#dib0700)|dib0700|-|-|-|-|-|-|-|-|-|-|-||S||
-
+| Producer | Device | driver| duo | solo | uno | ultimo | zero | solo2 | duo2 | solose | solo4k | uno4k | ultimo4k | zero4k | uno4kse | duo4k |
+|----------|--------|-------|-----|------|-----|--------|------|-------|------|--------|--------|-------|----------|--------|---------|-----|
+|Avermedia|[A850](#af9015)|af9015|||||||||||||S|S|
+|Avermedia|[A867](#af9035)|af9035|
+|Hauppauge|[WinTV-MiniStick](#siano)|siano|||||||||||||S|S|
+|Hauppauge|[WinTV-Nova-T](#dib0700)|dib0700|  
+|Hauppauge|[WinTV-Nova-TD](#dib0700)|dib0700|||||||||||||S|S|
+|Sky|[digital key (led blue)](#af9035)|af9035|||||||||||||S|S|  
+|Sky|[digital key (led green)](#as102)|as102|||||||||||||S|S|
+|VU+|[USB TUNER Turbo](#turbo)|turbo|*|*|*|*|*|*|*|*|*|*|*|*|*|*|
+|EVOLVEO|[XtraTV](#af9035)|af9035|-|-|-|-|-|-|-|-|-|-|-||||
+|Hama|[Hybrid DVB-T](#dib0700)|dib0700|-|-|-|-|-|-|-|-|-|-|-||||  
+|Hauppauge|[WinTV-soloHD](#em28xx)|em28xx|-|-|-|-|-|-|-|-|-|-|-||||
+|Mygica/Geniatech|[S2870](#dib0700)|dib0700|-|-|-|-|-|-|-|-|-|-|-||||
+|Terratec|[H7 Revision 4](#dvbsky-classic)|dvbsky-classic|-|-|-|-|-|-|-|-|-|-|-||||
+|TerraTec|[T1](#af9035)|af9035|-|-|-|-|-|-|-|-|-|-|-||||
+|Microsoft|[Xbox One Digital TV](#dib0700)|dib0700|-|-|-|-|-|-|-|-|-|-|-||S||
 # geniatech-t230
 ```shell
 opkg update
