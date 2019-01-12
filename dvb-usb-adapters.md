@@ -5,6 +5,10 @@ Here is a list of known-to-work device with the onboard chipset and the correct 
 If you have enough spare flash and you have a not-listed device, feel free to install all the plugin.
 Sometime these driver supports multiple device or you device could be a clone of another one.
 
+| Tuner Device | Tested on |
+|              | duo |solo| uno | ultimo |zero|
+|--------------|-----------|
+
 [Avermedia A850 - af9015](#af9015)  
 [Avermedia A867 - af9035](#af9035)  
 [Hauppauge WinTV-MiniStick - siano](#siano)  
