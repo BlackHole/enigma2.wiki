@@ -14,10 +14,9 @@ Legend
 |    S   | scan          |
 |    *   | scan+video    |
 
-| Tuner Device | duo | solo | uno | ultimo |zero|
-|--------------|-----|------|-----|--------|----|
-
-[Avermedia A850 - af9015](#af9015)  
+| Tuner Device | duo | solo | uno | ultimo | zero | solo2 | duo2 | solose | solo4k | uno4k | ultimo4k | zero4k | uno4kse | duo4k |
+|--------------|-----|------|-----|--------|------|-------|------|--------|--------|-------|----------|--------|---------|-----|
+|[Avermedia A850 - af9015](#af9015)
 [Avermedia A867 - af9035](#af9035)  
 [Hauppauge WinTV-MiniStick - siano](#siano)  
 [Hauppauge WinTV-Nova-T - dib0700](#dib0700)  
