@@ -7,16 +7,12 @@ Sometime these driver supports multiple device or you device could be a clone of
 
 Legend  
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 | Symbol | Value         |
 | ------ | ------------- |
 |        | unknown       |
 |    -   | not available |
-|    S   | scan |
-|    *   | scan+video |
+|    S   | scan          |
+|    *   | scan+video    |
 
 | Tuner Device | duo | solo | uno | ultimo |zero|
 |--------------|-----|------|-----|--------|----|
