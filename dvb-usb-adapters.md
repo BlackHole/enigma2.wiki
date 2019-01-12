@@ -13,6 +13,14 @@ Sometime these driver supports multiple device or you device could be a clone of
 [Sky digital key (led blue) - af9035](#af9035)  
 [Sky digital key (led green) - as102](#as102)  
 [VU+ USB TUNER Turbo - turbo](#turbo)  
+**Only new arm boxes: (vuuno4kse, vuzero4k, vuduo4k)**  
+[EVOLVEO XtraTV - af9035](#af9035)  
+[Hama Hybrid DVB-T - dib0700](#dib0700)  
+[Hauppauge WinTV-soloHD - em28xx](#em28xx)  
+[Mygica/Geniatech S2870 - dib0700](#dib0700)  
+[Terratec H7 Revision 4 - dvbsky-classic](#dvbsky-classic)  
+[TerraTec T1 - af9035](#af9035)  
+[Xbox One Digital TV - dib0700](#dib0700)  
 
 # geniatech-t230
 ```shell
@@ -64,7 +72,7 @@ opkg install enigma2-plugin-drivers-dvb-usb-dvbsky-classic
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-dw2102
 ```
-# em28xx
+# em28xx (currently broken)
 ```shell
 opkg update
 opkg install enigma2-plugin-drivers-dvb-usb-em28xx
