@@ -9,7 +9,7 @@ Legend
 
 | Symbol | Value         |
 | ------ | ------------- |
-|        | unknown       |
+|        | untestet      |
 |    -   | not available |
 |    S   | scan          |
 |    *   | scan+video    |
@@ -25,12 +25,12 @@ Legend
 |[Sky digital key (led green) - as102](#as102)  
 |[VU+ USB TUNER Turbo - turbo](#turbo)  
 |[EVOLVEO XtraTV - af9035](#af9035)|-|-|-|-|-|-|-|-|-|-|-||||
-|[Hama Hybrid DVB-T - dib0700](#dib0700)  
-|[Hauppauge WinTV-soloHD - em28xx](#em28xx)  
-|[Mygica/Geniatech S2870 - dib0700](#dib0700)  
-|[Terratec H7 Revision 4 - dvbsky-classic](#dvbsky-classic)  
-|[TerraTec T1 - af9035](#af9035)  
-|[Xbox One Digital TV - dib0700](#dib0700)  
+|[Hama Hybrid DVB-T - dib0700](#dib0700)|-|-|-|-|-|-|-|-|-|-|-||||  
+|[Hauppauge WinTV-soloHD - em28xx](#em28xx)|-|-|-|-|-|-|-|-|-|-|-||||
+|[Mygica/Geniatech S2870 - dib0700](#dib0700)|-|-|-|-|-|-|-|-|-|-|-||||
+|[Terratec H7 Revision 4 - dvbsky-classic](#dvbsky-classic)|-|-|-|-|-|-|-|-|-|-|-||||
+|[TerraTec T1 - af9035](#af9035)|-|-|-|-|-|-|-|-|-|-|-||||
+|[Xbox One Digital TV - dib0700](#dib0700)|-|-|-|-|-|-|-|-|-|-|-||S||
 
 # geniatech-t230
 ```shell
