@@ -16,13 +16,13 @@ Legend
 
 | Tuner Device | driver| duo | solo | uno | ultimo | zero | solo2 | duo2 | solose | solo4k | uno4k | ultimo4k | zero4k | uno4kse | duo4k |
 |--------------|-------|-----|------|-----|--------|------|-------|------|--------|--------|-------|----------|--------|---------|-----|
-|[Avermedia A850](#af9015)|af9015|
+|[Avermedia A850](#af9015)|af9015|||||||||||||S|S|
 |[Avermedia A867](#af9035)|af9035|
-|[Hauppauge WinTV-MiniStick](#siano)|siano|
+|[Hauppauge WinTV-MiniStick](#siano)|siano|||||||||||||S|S|
 |[Hauppauge WinTV-Nova-T](#dib0700)|dib0700|  
-|[Hauppauge WinTV-Nova-TD](#dib0700)|dib0700|  
-|[Sky digital key (led blue)](#af9035)|af9035|  
-|[Sky digital key (led green)](#as102)|as102|  
+|[Hauppauge WinTV-Nova-TD](#dib0700)|dib0700|||||||||||||S|S|
+|[Sky digital key (led blue)](#af9035)|af9035|||||||||||||S|S|  
+|[Sky digital key (led green)](#as102)|as102|||||||||||||S|S|
 |[VU+ USB TUNER Turbo](#turbo)|turbo|*|*|*|*|*|*|*|*|*|*|*|*|*|*|
 |[EVOLVEO XtraTV](#af9035)|af9035|-|-|-|-|-|-|-|-|-|-|-||||
 |[Hama Hybrid DVB-T](#dib0700)|dib0700|-|-|-|-|-|-|-|-|-|-|-||||  
