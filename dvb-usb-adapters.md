@@ -7,8 +7,8 @@ Sometime these driver supports multiple device or you device could be a clone of
 
 Legend  
 | Symbol | Value         |
-|--------|---------------|
-|        | unknown |
+| ------ | ------------- |
+|        | unknown       |
 |    -   | not available |
 |    S   | scan |
 |    *   | scan+video |
