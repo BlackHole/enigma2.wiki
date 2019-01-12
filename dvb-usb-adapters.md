@@ -9,7 +9,7 @@ Legend
 
 | Symbol | Value         |
 | ------ | ------------- |
-|        | untestet      |
+|        | untested      |
 |    -   | not available |
 |    S   | scan          |
 |    *   | scan+video    |
