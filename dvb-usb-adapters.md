@@ -30,7 +30,7 @@ Legend
 |Mygica/Geniatech|[S2870](#dib0700)|dib0700|-|-|-|-|-|-|-|-|-|-|-||||
 |Terratec|[H7 Revision 4](#dvbsky-classic)|dvbsky-classic|-|-|-|-|-|-|-|-|-|-|-||||
 |TerraTec|[T1](#af9035)|af9035|-|-|-|-|-|-|-|-|-|-|-||||
-|Microsoft|[Xbox One Digital TV](#dib0700)|dib0700|-|-|-|-|-|-|-|-|-|-|-||*|*|
+|Microsoft|[Xbox One Digital TV](#dib0700)|dib0700|-|-|-|-|-|-|-|-|-|-|-|*|*|*|
 # geniatech-t230
 ```shell
 opkg update
