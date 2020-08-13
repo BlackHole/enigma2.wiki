@@ -17,14 +17,14 @@ vuduo4k   |4.1.45  |
 
 vuduo2:
 =====
-`
+```
 # opkg list_installed | grep dvb-sky
 dvb-sky-module-dvb-usb-dvbsky - 141106-r0
 dvb-sky-module-dvb-usb-v2 - 141106-r0
 dvb-sky-module-dvbsky-m88ds3103 - 141106-r0
 dvb-sky-module-dvbsky-m88rs6000 - 141106-r0
 dvb-sky-module-sit2fe - 141106-r0
-`
+```
 
 vuzero:
 =====
