@@ -38,6 +38,22 @@ dvb-sky-module-sit2fe - 141106-r0
 ```
 
 
+vuzero4k
+=======
+```
+Configuring kernel-module-dvb-usb-v2-4.1.20-1.9.
+Configuring firmware-dvb-usb-s660.
+Configuring kernel-module-si2168-4.1.20-1.9.
+Configuring firmware-dvb-fe-ds3xxx.
+Configuring firmware-dvb-fe-ds3000.
+Configuring kernel-module-dvb-usb-dvbsky-4.1.20-1.9.
+Configuring kernel-module-si2157-4.1.20-1.9.
+Configuring kernel-module-m88ds3103-4.1.20-1.9.
+Configuring firmware-dvb-fe-si2168.
+Configuring kernel-module-ts2020-4.1.20-1.9.
+Configuring enigma2-plugin-drivers-dvb-usb-dvbsky-classic.
+```
+
 windows driver
 http://www.dvbsky.net/download/win10drv_180820.zip (Confirmed)
 
