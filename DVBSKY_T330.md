@@ -15,13 +15,16 @@ vuuno4kse |4.1.20  |
 vuzero4k  |4.1.20  |
 vuduo4k   |4.1.45  |
 
-vuzero lsmod:
+vuzero:
 =====
-dvb-sky-module-dvb-usb-dvbsky - 141106-r0
-dvb-sky-module-dvb-usb-v2 - 141106-r0
-dvb-sky-module-dvbsky-m88ds3103 - 141106-r0
-dvb-sky-module-dvbsky-m88rs6000 - 141106-r0
-dvb-sky-module-sit2fe - 141106-r0
+`
+# opkg list_installed | grep dvb-sky
+dvb-sky-module-dvb-usb-dvbsky - 141106-r0 
+dvb-sky-module-dvb-usb-v2 - 141106-r0 
+dvb-sky-module-dvbsky-m88ds3103 - 141106-r0 
+dvb-sky-module-dvbsky-m88rs6000 - 141106-r0 
+dvb-sky-module-sit2fe - 141106-r0 
+`
 
 
 windows driver
@@ -29,8 +32,3 @@ http://www.dvbsky.net/download/win10drv_180820.zip (Confirmed)
 
 
 
-| vuzero(1)
-==================
-
-
-Blackhole
