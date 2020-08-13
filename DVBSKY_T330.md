@@ -5,7 +5,7 @@ vusolo    |3.9.6   |
 vuuno     |3.9.6   |
 vuultimo  |3.9.6   |
 vusolo2   |3.13.5  |
-vuduo2    |3.13.5  |
+vuduo2    |3.13.5  |X(vendor)   |
 vusolose  |3.13.5  |
 vuzero    |3.13.5  |X(vendor)   |
 vusolo4k  |3.14.28 |
@@ -14,6 +14,12 @@ vuultimo4k|3.14.28 |
 vuuno4kse |4.1.20  |
 vuzero4k  |4.1.20  |
 vuduo4k   |4.1.45  |
+
+vuduo2:
+=====
+`
+# opkg list_installed | grep dvb-sky
+`
 
 vuzero:
 =====
