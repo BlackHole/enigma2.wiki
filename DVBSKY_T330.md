@@ -15,6 +15,8 @@ vuzero4k  |
 vuduo4k   |
 
 
+windows driver
+http://www.dvbsky.net/download/win10drv_180820.zip ?!?!
 
 
 
