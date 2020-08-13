@@ -41,6 +41,7 @@ dvb-sky-module-sit2fe - 141106-r0
 vuzero4k
 =======
 ```
+# opkg list_installed | grep dvbsky
 Configuring kernel-module-dvb-usb-v2-4.1.20-1.9.
 Configuring firmware-dvb-usb-s660.
 Configuring kernel-module-si2168-4.1.20-1.9.
@@ -58,6 +59,7 @@ Configuring enigma2-plugin-drivers-dvb-usb-dvbsky-classic.
 vuduo4k
 =======
 ```
+# opkg list_installed | grep dvbsky
 Configuring kernel-module-dvb-usb-v2-4.1.20-1.9.
 Configuring firmware-dvb-usb-s660.
 Configuring kernel-module-si2168-4.1.20-1.9.
