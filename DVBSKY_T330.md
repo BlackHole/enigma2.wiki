@@ -1,11 +1,11 @@
-box       | kernel | openbh 4.3 |
-----------|--------|------------|
+box       | kernel | openbh 4.3 | openbh 4.4 |
+----------|--------|------------|------------|
 bm750     |3.9.6   |
 vusolo    |3.9.6   |
 vuuno     |3.9.6   |
 vuultimo  |3.9.6   |
 vusolo2   |3.13.5  |
-vuduo2    |3.13.5  |X(vendor)   |
+vuduo2    |3.13.5  |            |X(vendor)   |
 vusolose  |3.13.5  |
 vuzero    |3.13.5  |X(vendor)   |
 vusolo4k  |3.14.28 |
@@ -19,6 +19,11 @@ vuduo2:
 =====
 `
 # opkg list_installed | grep dvb-sky
+dvb-sky-module-dvb-usb-dvbsky - 141106-r0
+dvb-sky-module-dvb-usb-v2 - 141106-r0
+dvb-sky-module-dvbsky-m88ds3103 - 141106-r0
+dvb-sky-module-dvbsky-m88rs6000 - 141106-r0
+dvb-sky-module-sit2fe - 141106-r0
 `
 
 vuzero:
