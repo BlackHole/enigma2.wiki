@@ -12,7 +12,7 @@ vusolo4k  |3.14.28 |
 vuuno4k   |3.14.28 |
 vuultimo4k|3.14.28 |
 vuuno4kse |4.1.20  |
-vuzero4k  |4.1.20  |X(kernel)   |
+vuzero4k  |4.1.20  |X(kernel)   |X(kernel)
 vuduo4k   |4.1.45  |
 
 vuduo2:
