@@ -9,8 +9,8 @@ vuduo2    |3.13.5  |X(vendor)   |X(vendor)   |
 vusolose  |3.13.5  |
 vuzero    |3.13.5  |X(vendor)   |X(vendor)   |
 vusolo4k  |3.14.28 |X(vendor)   |
-vuuno4k   |3.14.28 |            |            |?(kernel-media-tree)|
-vuultimo4k|3.14.28 |X(vendor)   |X(vendor)   |KO                  |
+vuuno4k   |3.14.28 |            |            |X(kernel-media-tree)|
+vuultimo4k|3.14.28 |X(vendor)   |X(vendor)   |                    |
 vuuno4kse |4.1.20  |            |should work |X(kernel)           |
 vuzero4k  |4.1.20  |X(kernel)   |X(kernel)   |should work         |
 vuduo4k   |4.1.45  |X(kernel)   |X(kernel)   |in omb fails        |
