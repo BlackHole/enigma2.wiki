@@ -11,8 +11,8 @@ vuzero    |3.13.5  |X(vendor)   |X(vendor)   |
 vusolo4k  |3.14.28 |X(vendor)   |
 vuuno4k   |3.14.28 |
 vuultimo4k|3.14.28 |X(vendor)   |X(vendor)   |KO                  |
-vuuno4kse |4.1.20  |            |            |X(kernel)          |
-vuzero4k  |4.1.20  |X(kernel)   |X(kernel)   |
+vuuno4kse |4.1.20  |            |should work |X(kernel)           |
+vuzero4k  |4.1.20  |X(kernel)   |X(kernel)   |should work         |
 vuduo4k   |4.1.45  |X(kernel)   |X(kernel)   |in omb fails        |
 
 
