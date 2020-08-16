@@ -5,7 +5,7 @@ vusolo    |3.9.6   |
 vuuno     |3.9.6   |X(vendor)   |X(vendor)   |
 vuultimo  |3.9.6   |
 vusolo2   |3.13.5  |
-vuduo2    |3.13.5  |X(vendor)   |X(vendor)   |X(vendor)           |
+vuduo2    |3.13.5  |X(vendor)   |X(vendor)   |X(media-tree)       |
 vusolose  |3.13.5  |
 vuzero    |3.13.5  |X(vendor)   |X(vendor)   |
 vusolo4k  |3.14.28 |X(vendor)   |
