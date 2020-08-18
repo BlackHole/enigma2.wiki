@@ -2,7 +2,7 @@ box       | kernel | openbh 4.3 | openbh 4.4 | blackhole 3.0.9.x  |
 ----------|--------|------------|------------|--------------------|
 bm750     |3.9.6   |
 vusolo    |3.9.6   |
-vuuno     |3.9.6   |X(vendor)   |X(vendor)   |
+vuuno     |3.9.6   |X(vendor)   |X(vendor)   |X(media-tree)       |
 vuultimo  |3.9.6   |
 vusolo2   |3.13.5  |
 vuduo2    |3.13.5  |X(vendor)   |X(vendor)   |X(media-tree)       |
